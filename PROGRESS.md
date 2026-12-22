@@ -2,11 +2,11 @@
 
 ## Estado atual
 
-O projeto esta na fase de descoberta: a ideia e um chaveiro eletronico portatil com jogos simples, baseado em microcontrolador e tela OLED. Ainda nao existe codigo ou prototipo.
+O projeto esta na fase de validacao inicial: a ideia e um chaveiro eletronico portatil com jogos simples, baseado em microcontrolador e tela OLED. Os componentes comprados ja chegaram, mas ainda nao existe codigo ou prototipo funcional.
 
 ## Proxima etapa
 
-Pesquisar a viabilidade dos componentes de referencia e definir um primeiro prototipo minimo.
+Conferir e testar com seguranca o multimetro, a XIAO ESP32-C3 e a tela OLED antes de montar o primeiro prototipo minimo.
 
 ## Historico
 
@@ -20,7 +20,12 @@ Pesquisar a viabilidade dos componentes de referencia e definir um primeiro prot
 - Inventariados componentes adicionais: protoboard, jumpers, LEDs, modulos infravermelhos e LDR, buzzer, LM35DZ, resistores, EL817, rele, bornes, diodos, BC327-25, capacitores, transformador e multimetro.
 - Registrado que nenhum componente foi testado e que a placa perfurada possui bornes, rele, diodo, resistor, transistor e fios ja soldados.
 - Registrada a lista textual de componentes do video de referencia: perfboard, OLED de 0,96 polegada, XIAO ESP32-C3, dois botoes, chave liga/desliga e bateria LiPo de 3,7 V.
-- Comprados uma Seeed Studio XIAO ESP32-C3, um modulo OLED I2C SSD1306 de 0,96 polegada e 128 x 64 pixels, e um cabo de reposicao para o multimetro; os itens devem chegar em alguns dias e ainda precisam ser testados.
+- Comprados uma Seeed Studio XIAO ESP32-C3, um modulo OLED I2C SSD1306 de 0,96 polegada e 128 x 64 pixels, e um cabo de reposicao para o multimetro; os itens foram recebidos e ainda precisam ser testados.
+
+### 2026-12-22
+
+- Confirmado que a XIAO ESP32-C3, o modulo OLED SSD1306 e os cabos de reposicao do multimetro foram recebidos.
+- Retomado o projeto na etapa de conferencia fisica e testes individuais; ainda nao ha prototipo funcional.
 
 ## Pendencias
 

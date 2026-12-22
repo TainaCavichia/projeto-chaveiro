@@ -102,7 +102,7 @@ O video nao informa o modelo exato da tela OLED, da chave ou da bateria, nem det
 - Modulo display OLED 0,96 polegada I2C SSD1306, 128 x 64 pixels.
 - Cabo de reposicao para o multimetro; sera necessario testar o multimetro depois da entrega.
 
-Os itens ainda nao foram recebidos nem testados. A placa e a tela devem ser validadas individualmente antes da montagem, e o multimetro so deve ser usado depois de confirmar que o cabo e as pontas de prova estao em boas condicoes.
+Os itens comprados ja foram recebidos, mas ainda nao foram testados. A placa e a tela devem ser validadas individualmente antes da montagem, e o multimetro so deve ser usado depois de confirmar que o cabo e as pontas de prova estao em boas condicoes.
 
 Nenhum componente foi testado quanto ao funcionamento. Na placa perfurada estao soldados os dois bornes de 3 vias, o rele, um diodo, um resistor e o transistor. A placa tambem possui fios soldados cuja funcao ainda e desconhecida.
 
