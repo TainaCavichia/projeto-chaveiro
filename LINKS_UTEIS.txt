@@ -1,0 +1,11 @@
+Projeto Chaveiro - Links uteis
+
+[XIAO ESP32-C3] Documentacao oficial da Seeed Studio
+https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/
+
+Descricao: Introducao, especificacoes, mapa de pinos, configuracao no Arduino IDE, uso da bateria e exemplos para a Seeed Studio XIAO ESP32-C3.
+
+Video de referencia do projeto:
+https://www.instagram.com/reel/DfBRSxZxIjb/?utm_source=ig_web_copy_link&cnvx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==
+
+Componentes informados na publicacao: perfboard, OLED de 0,96 polegada, Seeed XIAO ESP32-C3, dois botoes tactile push button, chave liga/desliga e bateria LiPo de 3,7 V.
